@@ -13,3 +13,5 @@
 <a href="https://imgur.com/a/isxowBC"><img src="https://i.imgur.com/tE0Qvxu.png" title="source: imgur.com" /></a>
 
 **Update 5.0:** 4/5/2020 After taking the play test data into account I made changes to the walk-able space of the level to make movement easier in accordance with player feedback, also moved the lightning gun pickups to the bottom of the ramps to push play downstairs, same goes for added armor drops in a location that can only be reached by a player dropping from the top two floored onto them, to encourage players to jump down to the lower levels, then fight back up to the top repeatedly. Also made multiple aesthetic changes to the cover on the floor of the level to make the bottom area more visually interesting.
+[Changes Highlighted in Red]
+<a href="https://imgur.com/a/Q49h3Wu"><img src="https://i.imgur.com/Dd7Galy.jpg" title="source: imgur.com" /></a>
