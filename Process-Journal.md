@@ -19,3 +19,8 @@
 [Changes Highlighted in Red]
 
 <a href="https://imgur.com/a/Q49h3Wu"><img src="https://i.imgur.com/Dd7Galy.jpg" title="source: imgur.com" /></a>
+
+**Update 6.0:** 4/16/2020 In this update I reflected on feedback from players to add more powerful armor on top the the side stands to reward players for jumping down from the high ground. I also changed out the lightning gun for the super shot gun as the lightning gun had a very limited range and low ammo count per pick up. I then re-textured the map while still keeping the red vs blue color scheme, and chose a name for the map **DUAL POWER**
+
+<a href="https://imgur.com/a/6oHM7kf"><img src="https://i.imgur.com/hKiNVRC.jpg" title="source: imgur.com" /></a>
+
